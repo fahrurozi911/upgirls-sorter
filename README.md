@@ -2,18 +2,6 @@
 
 Aplikasi web berbasis Next.js dan Supabase untuk mengelola data member serta melakukan penyortiran/pemeringkatan member berdasarkan batch dan status.
 
-## Daftar Isi
-
-- [Fitur Utama](#fitur-utama)
-- [Teknologi yang Digunakan](#teknologi-yang-digunakan)
-- [Struktur Folder](#struktur-folder)
-- [Konfigurasi Environment Variables](#konfigurasi-environment-variables)
-- [Setup Database & Storage di Supabase](#setup-database--storage-di-supabase)
-- [Alur Penggunaan](#alur-penggunaan)
-- [Menjalankan Secara Lokal](#menjalankan-secara-lokal)
-- [Deployment ke Vercel & Push ke GitHub](#deployment-ke-vercel--push-ke-github)
-- [Troubleshooting Umum](#troubleshooting-umum)
-
 ## Fitur Utama
 
 - **Sorter Member**: Menampilkan daftar member dengan filter batch (`Batch 1`–`Batch 4`) dan status (`Active`, `Graduated`, dll.) serta proses pemeringkatan/penyortiran.
